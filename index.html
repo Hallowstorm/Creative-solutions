@@ -1,0 +1,65 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Solutions | Premium Slider</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+ <nav class="navbar">
+    <div class="nav-logo">Creative<span>Solutions</span></div>
+    
+    <div class="menu-toggle" id="mobile-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="insights.html">Insights</a></li>
+        <li><a href="login.html" class="nav-btn" onclick="login()">Login</a></li>
+    </ul>
+</nav>
+    <div class="slider-container" aria-roledescription="carousel">
+        <div class="slides" id="slides">
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174" alt="Modern office space">
+                <div class="caption">
+                    <h1>Creative Solutions</h1>
+                    <p>We design beautiful experiences</p>
+                </div>
+            </div>
+
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Digital technology networking">
+                <div class="caption">
+                    <h1>Grow Your Business</h1>
+                    <p>Technology that scales with you</p>
+                </div>
+            </div>
+
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f" alt="Business analytics chart">
+                <div class="caption">
+                    <h1>Data Driven</h1>
+                    <p>Insights to lead the market</p>
+                </div>
+            </div>
+        </div>
+
+        <button class="prev" onclick="prevSlide()" aria-label="Previous Slide">❮</button>
+        <button class="next" onclick="nextSlide()" aria-label="Next Slide">❯</button>
+
+        <div class="dots-container">
+            <span class="dot active" onclick="currentSlide(0)"></span>
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
